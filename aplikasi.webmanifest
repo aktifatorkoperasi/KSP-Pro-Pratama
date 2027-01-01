@@ -1,9 +1,10 @@
 {
- "name": "KSP Pro Online",
- "short_name": "KSP Pro",
+ "id": "./",
+ "name": "KSP Pro - Data Contoh",
+ "short_name": "Data Contoh",
  "description": "Aplikasi koperasi simpan pinjam karya Aris Febrianto Pratama",
  "lang": "id",
- "start_url": "./",
+ "start_url": "./?k=contoh",
  "scope": "./",
  "display": "standalone",
  "background_color": "#131D38",
